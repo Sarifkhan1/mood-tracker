@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Journal | Offline</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <meta name="theme-color" content="#00c6ff">
+</head>
+<body class="offline-page">
+    <main class="offline-container">
+        <div class="offline-card">
+            <div class="offline-icon">📡</div>
+            <h1>You are offline</h1>
+            <p>Don’t worry—recent pages and journal entries are still available. Reconnect to sync new reflections.</p>
+            <a href="{{ url_for('index') }}" class="btn btn-primary">Go Home</a>
+        </div>
+    </main>
+</body>
+</html>
+
